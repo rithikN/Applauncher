@@ -1,0 +1,9 @@
+{
+  "args": [
+    "-noAutoloadPlugins",
+    "-log", "${TEMP}/maya_layout_${USER}.log",
+    "-script", "${SHOW_DIR}/departments/layout/startup/maya/startup.mel",
+    "-proj", "${PROJECT_DIR}",
+    "${FILE}"
+  ]
+}

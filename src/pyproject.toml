@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "launcher-framework"
+version = "0.1.0"
+description = "Config-driven launcher framework with app plugins and show providers"
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.setuptools]
+packages = ["launcher_framework", "launcher_framework.core", "launcher_framework.plugins"]

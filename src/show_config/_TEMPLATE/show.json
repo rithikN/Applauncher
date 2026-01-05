@@ -1,0 +1,7 @@
+{
+  "name": "Template Show",
+  "apps": ["Maya2024"],
+  "env": {
+    "SHOW_DIR": "${SHOW_DIR}"
+  }
+}

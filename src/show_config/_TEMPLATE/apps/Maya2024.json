@@ -1,0 +1,17 @@
+{
+  "plugin": "maya2024",
+  "exe": {
+    "windows": "C:/Program Files/Autodesk/Maya2024/bin/maya.exe"
+  },
+  "env": {
+    "MAYA_APP_DIR": "${SHOW_DIR}/tools/maya"
+  },
+  "args": [
+    "-noAutoloadPlugins",
+    "-log", "${TEMP}/maya_${USER}.log",
+    "-script", "${SHOW_DIR}/startup/maya/startup.mel",
+    "-proj", "${PROJECT_DIR}",
+    "${FILE}"
+  ],
+  "workdir": "${PROJECT_DIR}"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "HLD",
+  "apps": ["Maya2024"],
+  "env": {
+    "SHOW": "HLD",
+    "SHOW_DIR": "${SHOW_DIR}"
+  },
+  "default_apps_by_dept": {
+    "comp": "nuke",
+    "anim": "maya2024",
+    "tex": ["substance", "maya2024"]
+  },
+  "default_app": "maya2024"
+}
