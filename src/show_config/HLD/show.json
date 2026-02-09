@@ -1,6 +1,5 @@
 {
   "name": "HLD",
-  "apps": ["Maya2024"],
   "env": {
     "SHOW": "HLD",
     "SHOW_DIR": "${SHOW_DIR}"

@@ -1,3 +1,22 @@
+# 🎬 AppLauncher Framework
+
+A **configuration-driven, show-aware DCC application launcher** for CG / VFX studios.
+
+AppLauncher launches Maya, Nuke, Houdini, and internal tools with the **correct show context, environment, and startup configuration**, without hardcoding paths or logic in Python.
+
+This tool is intentionally **simple, scalable, and pipeline-agnostic**.
+
+---
+
+## ✨ Core Principles
+
+- JSON-only configuration (no YAML, no Rez required)
+- Show-aware (Folder-based or Kitsu-based)
+- Department overrides (anim / lgt / comp, etc.)
+- Token expansion (`${SHOW}`, `${PROJECT_DIR}`, `${FILE}`, etc.)
+- Plugin-based DCC launch logic
+- Cross-platform (Windows / Linux / macOS)
+- No pipeline coupling
 
 > **Launcher ≠ Pipeline**  
 > This tool launches applications.  
@@ -87,8 +106,9 @@ python -m launcher_framework run --show HLD --app maya2024 --dry-run
 > - resolved command
 > - working directory
 > - environment overrides
+---
 
-#### Kitsu mode (optional)  
+## Kitsu mode (optional)  
 Install `gazu` in your Python env, then set:  
 ```powershell  
   APPLAUNCHER_SHOW_SOURCE=kitsu  
@@ -102,27 +122,21 @@ Install `gazu` in your Python env, then set:
 ```
 ###### Or run with:  
 ```powershell  
-python -m launcher_framework run --show-source kitsu
+  --show-source kitsu
 ```
----
 
 ## 🔑 Tokens Available in Configs
-
-## 🔑 Tokens Available in Configs
-
 | Token               | Description                       |
-|---------------------|-----------------------------------|
-| `${SHOW}`           | Show code                         |
-| `${SHOW_DIR}`       | Show config directory             |
-| `${DEPT}`           | Department                        |
-| `${USER}`           | OS username                       |
-| `${PLATFORM}`       | windows / linux / mac             |
-| `${PROJECT_DIR}`    | Project directory passed from CLI |
-| `${FILE}`           | File to open                      |
-| `${PATH}`           | Inherited OS PATH                 |
-| `${MAYA_SCRIPT_PATH}` | Existing env variable           |
-
-
+| ------------------- | --------------------------------- |
+| ${SHOW}             | Show code                         |
+| ${SHOW_DIR}         | Show config directory             |
+| ${DEPT}             | Department                        |
+| ${USER}             | OS username                       |
+| ${PLATFORM}         | windows / linux / mac             |
+| ${PROJECT_DIR}      | Project directory passed from CLI |
+| ${FILE}             | File to open                      |
+| ${PATH}             | Inherited OS PATH                 |
+| ${MAYA_SCRIPT_PATH} | Existing env variable             |
 > #### Tokens can be used in:
 > - executable paths
 > - arguments

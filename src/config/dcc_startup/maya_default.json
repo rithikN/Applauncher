@@ -1,0 +1,36 @@
+{
+  "cleanup_unknown_nodes": true,
+  "cleanup_unknown_plugins": true,
+
+  "remove_node_types": ["turtle"],
+
+  "disable_autoload_plugins": ["turtle"],
+
+  "enable_plugins": [
+    "fbxmaya",
+    "Unfold3D",
+    "mtoa",
+    "mayaUsdPlugin"
+  ],
+
+  "fps": "pal",
+
+  "frame_range": {
+    "enabled": true,
+    "start_env": "START_FRAME",
+    "end_env": "END_FRAME",
+    "set_current_time_to_start": true
+  },
+
+  "ocio": {
+    "enabled": true,
+    "config_path": "${STUDIO_OCIO}/${SHOW}/config.ocio"
+  },
+
+  "set_scene_attributes": {
+    "defaultResolution.width": 1920,
+    "defaultResolution.height": 1080,
+    "defaultArnoldRenderOptions.autotx": 0,
+    "defaultArnoldRenderOptions.use_existing_tiled_textures": 0
+  }
+}

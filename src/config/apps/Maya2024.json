@@ -1,0 +1,16 @@
+{
+  "plugin": "maya2024",
+  "exe": {
+    "windows": "C:/Program Files/Autodesk/Maya2022/bin/maya.exe"
+  },
+  "env": {
+    "MAYA_SCRIPT_PATH": "${PIPELINE_MAYA_SCRIPTS};${SHOW_DIR}/startup/maya/scripts;${CONFIG_ROOT}/config/dcc_startup/maya/scripts;${MAYA_SCRIPT_PATH}",
+    "PYTHONPATH": "${PIPELINE_CORE_SRC};${PIPELINE_MAYA_SCRIPTS};${SHOW_DIR}/startup/maya/scripts;${CONFIG_ROOT}/config/dcc_startup/maya/scripts;${PYTHONPATH}"
+  },
+  "args": [
+    "-noAutoloadPlugins",
+    "-file",
+    "${FILE}"
+  ],
+  "workdir": "${PROJECT_DIR}"
+}

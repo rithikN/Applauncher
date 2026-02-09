@@ -1,5 +1,9 @@
 {
   "env": {
-    "STUDIO_PIPELINE": "1"
+    "STUDIO_PIPELINE": "1",
+    "APPLAUNCHER_CONFIG_ROOT": "${CONFIG_ROOT}",
+    "PIPELINE_CORE_": "//10.10.10.54/python_packages/rithik/pipeline/pipeline_core/src",
+    "PIPELINE_CORE": "    C:/Users/sknay/PycharmProjects/cgi/pipeline/pipeline_core/src",
+    "PIPELINE_MAYA_SCRIPTS": "${PIPELINE_CORE}/scripts/maya"
   }
 }
